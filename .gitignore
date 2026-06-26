@@ -1,0 +1,13 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Temporary render/build folders
+tmp/
+
+# Python cache
+__pycache__/
+*.pyc
+
